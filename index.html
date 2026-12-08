@@ -19,35 +19,36 @@
     --graphite:#292D32;
   }
   *{box-sizing:border-box}
-  body{margin:0;font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--graphite);background:var(--white);line-height:1.6}
-  header{background:var(--navy);padding:28px 20px 8px;text-align:center}
-  header img{width:min(300px,80vw);height:auto;display:block;margin:0 auto}
-  .hero{background:var(--navy);color:var(--white);text-align:center;padding:28px 20px 44px}
-  .hero p.kicker{margin:0 0 12px;font-family:Montserrat,sans-serif;letter-spacing:.18em;text-transform:uppercase;font-size:13px;color:var(--ice)}
-  h1{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(32px,6vw,52px);line-height:1.12;margin:0 auto 16px;max-width:760px}
-  .hero .accent{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;color:#7db9ff}
-  .hero p.sub{max-width:640px;margin:0 auto;font-size:18px;color:var(--ice)}
+  body{margin:0;font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--graphite);background:var(--white);line-height:1.65}
+  header{background:var(--navy);padding:26px 20px 6px;text-align:center}
+  header img{width:min(280px,78vw);height:auto;display:block;margin:0 auto}
+  .hero{background:var(--navy);color:var(--white);text-align:center;padding:22px 20px 40px}
+  .hero p.kicker{margin:0 0 16px;font-family:Montserrat,sans-serif;letter-spacing:.18em;text-transform:uppercase;font-size:14px;color:var(--ice)}
+  .photo{max-width:680px;margin:0 auto 22px}
+  .photo img{width:100%;height:auto;display:block;border-radius:18px;border:3px solid rgba(255,255,255,.25)}
+  h1{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(38px,9vw,56px);line-height:1.08;margin:0 auto 16px;max-width:760px}
+  .hero p.sub{max-width:640px;margin:0 auto 26px;font-size:19px;color:var(--ice)}
+  .cta{display:block;width:min(420px,100%);margin:0 auto;background:var(--blue);color:var(--white);text-decoration:none;text-align:center;font-family:Montserrat,sans-serif;font-weight:800;font-size:20px;line-height:1.3;padding:18px 28px;border-radius:999px;box-shadow:0 10px 28px rgba(0,127,234,.45)}
+  .cta:hover{background:#0069c2}
   main{max-width:760px;margin:0 auto;padding:36px 20px 56px}
-  .details{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0 0 32px}
-  .detail{background:var(--light);border:1px solid #e4e7eb;border-radius:14px;padding:16px 18px}
+  .details{display:grid;grid-template-columns:1fr;gap:12px;margin:0 0 32px}
+  .detail{background:var(--light);border:1px solid #e4e7eb;border-radius:14px;padding:18px}
   .detail strong{display:block;font-family:Montserrat,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin-bottom:4px}
-  .detail span{font-size:17px;color:var(--graphite)}
-  h2{font-family:Montserrat,sans-serif;color:var(--navy);font-size:24px;margin:36px 0 12px}
-  p{font-size:18px}
+  .detail span{font-size:19px;color:var(--graphite)}
+  h2{font-family:Montserrat,sans-serif;color:var(--navy);font-size:26px;margin:36px 0 12px}
+  p{font-size:19px}
   ul{list-style:none;padding:0;margin:0}
-  ul li{font-size:18px;padding:12px 0 12px 34px;border-bottom:1px solid #e4e7eb;position:relative}
-  ul li::before{content:"✓";position:absolute;left:4px;top:12px;color:var(--blue);font-weight:700}
-  .not-included{background:var(--ice);border-radius:14px;padding:20px 22px;margin-top:28px}
+  ul li{font-size:19px;padding:14px 0 14px 36px;border-bottom:1px solid #e4e7eb;position:relative}
+  ul li::before{content:"✓";position:absolute;left:4px;top:14px;color:var(--blue);font-weight:700;font-size:20px}
+  .not-included{background:var(--ice);border-radius:14px;padding:22px;margin-top:28px}
   .not-included h2{margin-top:0}
   .not-included p{margin:0}
   .price{text-align:center;background:var(--navy);color:var(--white);border-radius:18px;padding:32px 24px;margin-top:36px}
-  .price .amount{font-family:Montserrat,sans-serif;font-size:52px;font-weight:800;line-height:1;margin:8px 0}
+  .price .amount{font-family:Montserrat,sans-serif;font-size:56px;font-weight:800;line-height:1;margin:8px 0}
   .price p{margin:6px 0;color:var(--ice)}
-  .cta{display:inline-block;margin-top:20px;background:var(--blue);color:var(--white);text-decoration:none;font-family:Montserrat,sans-serif;font-weight:700;font-size:18px;padding:16px 30px;border-radius:999px}
-  .cta:hover{background:#0069c2}
-  .pay-note{font-size:16px}
-  footer{text-align:center;color:#5b6470;font-size:15px;padding:0 20px 40px}
-  @media (max-width:560px){.details{grid-template-columns:1fr}}
+  .pay-note{font-size:17px}
+  footer{text-align:center;color:#5b6470;font-size:16px;padding:0 20px 40px}
+  @media (min-width:640px){.details{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -56,8 +57,12 @@
 </header>
 <section class="hero">
   <p class="kicker">Taller en vivo para emprendedoras</p>
+  <figure class="photo">
+    <img src="frasha-taller.jpg" alt="Frashamar Almanzar de Simply Financials LLC" width="1400" height="939">
+  </figure>
   <h1>Cierra tu año sin miedo y entra a la temporada de taxes con todo en orden ✨</h1>
   <p class="sub">Gente, señores, este es mi primer taller en vivo para mujeres emprendedoras que quieren dejar de correr detrás de sus papeles. Te enseño, paso a paso y con calma, cómo ordenar tu año para que llegues a taxes con claridad y tranquilidad. Es en grupo pequeño, para que puedas preguntar en vivo.</p>
+  <a class="cta" href="https://wa.me/4013407207">Quiero mi lugar ✨</a>
 </section>
 <main>
   <div class="details">
@@ -85,7 +90,6 @@
     <p>Primera edición</p>
     <p class="amount">$47</p>
     <p>por persona · Mínimo de 5 inscritas para dar el taller.</p>
-    <a class="cta" href="https://wa.me/4013407207">Quiero mi lugar ✨</a>
     <p class="pay-note">Pagas por Square o me escribes por WhatsApp y te guardo tu lugar. Te comparto el enlace de Zoom al confirmar tu lugar.</p>
   </div>
 </main>
